@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff7ed;
+  color: #4b2e2e;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #7b4f3a;
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+
+.logo {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.page {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(75, 46, 46, 0.15);
+  text-align: center;
+}
+
+.home-page {
+  background-color: #ffe8d6;
+}
+
+.about-page {
+  background-color: #f8d7da;
+}
+
+.contact-page {
+  background-color: #e8dff5;
+}
+
+.page h2 {
+  font-size: 30px;
+  margin-top: 0;
+}
+
+.page p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.emoji {
+  font-size: 36px;
+}
